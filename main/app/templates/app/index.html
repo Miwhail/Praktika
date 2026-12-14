@@ -1,0 +1,263 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<header class="site-header">
+    <div class="container">
+        <div class="header-brand">
+            <img src="{% static 'img/logo.svg' %}" alt="Логотип" class="logo" width="70" height="70">
+            <div class="brand-text">
+                <h1>ЭлектроКомпонент</h1>
+                <p>Разработка и серийное производство электронных компонентов, интегральных схем и сложных блоков для высокотехнологичной техники</p>
+            </div>
+        </div>
+
+        <section class="slider-section" aria-label="Слайдер производства">
+            <div class="slider" id="slider">
+                <div class="slides" id="slides">
+                    <div class="slide">
+                        <img src="{% static 'img/slide-1.jpg' %}" alt="Производство плат">
+                        <div class="slide-caption">Современные линии производства печатных плат</div>
+                    </div>
+                    <div class="slide">
+                        <img src="{% static 'img/slide-2.jpg' %}" alt="Разработка схем">
+                        <div class="slide-caption">Разработка и тестирование интегральных схем</div>
+                    </div>
+                    <div class="slide">
+                        <img src="{% static 'img/slide-3.jpg' %}" alt="Производство блоков">
+                        <div class="slide-caption">Серийное производство сложных блоков</div>
+                    </div>
+                </div>
+                <button class="slider-btn prev" id="prevBtn" aria-label="Назад">‹</button>
+                <button class="slider-btn next" id="nextBtn" aria-label="Вперед">›</button>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </section>
+    </div>
+</header>
+
+<main>
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">Собственное производство полного цикла</h2>
+            <div class="grid-2col">
+                <div class="text-col">
+                    <span class="badge">С 2005 года</span>
+                    <h3>От разработки до серийного выпуска</h3>
+                    <p>Завод «ЭлектроКомпонент» специализируется на разработке и серийном производстве электронных компонентов, многослойных печатных плат, интегральных микросхем и сложных функциональных блоков.</p>
+                    <p>Наши мощности позволяют выпускать до 5 млн компонентов в месяц, включая BGA, SMD и выводные элементы. Собственная лаборатория гарантирует соответствие стандартам ISO 9001 и IATF 16949.</p>
+                </div>
+                <div class="img-col">
+                    <img src="{% static 'img/about.jpg' %}" alt="Производственный цех" loading="lazy">
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">лет на рынке<br>микроэлектроники</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5 млн</div>
+                    <div class="stat-label">компонентов<br>в месяц</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">250+</div>
+                    <div class="stat-label">инженеров<br>и разработчиков</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">выходной контроль<br>качества</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="products">
+        <div class="container">
+            <h2 class="section-title">Наша продукция и компетенции</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="{% static 'img/product.jpg' %}" alt="Микросхемы" loading="lazy">
+                    <div class="card-content">
+                        <h3>Интегральные микросхемы</h3>
+                        <p>Разработка и производство аналоговых и цифровых ИС, включая специализированные чипы (ASIC) для промышленной автоматики и телекоммуникаций.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="{% static 'img/product2.jpg' %}" alt="Платы" loading="lazy">
+                    <div class="card-content">
+                        <h3>Многослойные печатные платы</h3>
+                        <p>Производство HDI-плат высокой плотности, гибких и жёстко-гибких структур, а также СВЧ-плат для радиотехники.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="{% static 'img/product3.jpg' %}" alt="Блоки" loading="lazy">
+                    <div class="card-content">
+                        <h3>Функциональные блоки</h3>
+                        <p>Сборка и тестирование законченных электронных модулей: источников питания, контроллеров и систем управления.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="{% static 'img/product4.jpg' %}" alt="Испытания" loading="lazy">
+                    <div class="card-content">
+                        <h3>Испытания и сертификация</h3>
+                        <p>Климатические, вибрационные и электрические испытания компонентов, входной и выходной контроль качества.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="tech">
+        <div class="container">
+            <h2 class="section-title">Передовые технологии</h2>
+            <div class="grid-2col reverse">
+                <div class="img-col">
+                    <img src="{% static 'img/tech.jpg' %}" alt="Линии" loading="lazy">
+                </div>
+                <div class="text-col">
+                    <h3>Автоматизированные линии и контроль</h3>
+                    <p>Мы используем современные автоматические линии монтажа SMD, системы оптического контроля (AOI) и рентгеновские установки для проверки BGA-соединений.</p>
+                    <ul class="features-list">
+                        <li>Оборудование ведущих мировых производителей (Yamaha, Siemens)</li>
+                        <li>Собственная R&D-лаборатория для разработки новых топологий</li>
+                        <li>Рентгеновский контроль скрытых соединений</li>
+                        <li>Лазерная маркировка и прослеживаемость партий</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="process">
+        <div class="container">
+            <h2 class="section-title">Как мы работаем</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3>Заявка и ТЗ</h3>
+                    <p>Вы оставляете заявку, наши инженеры связываются с вами для уточнения технического задания и требований.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3>Проектирование</h3>
+                    <p>Разрабатываем схемотехнику, топологию печатной платы и конструкторскую документацию.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3>Прототип</h3>
+                    <p>Изготавливаем опытный образец, проводим отладку и все необходимые виды испытаний.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <h3>Серийный выпуск</h3>
+                    <p>Запускаем массовое производство на автоматизированных линиях и осуществляем поставку.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="quality">
+        <div class="container">
+            <h2 class="section-title">Качество и надёжность</h2>
+            <div class="grid-2col">
+                <div class="text-col">
+                    <span class="badge">ISO 9001 · IATF 16949</span>
+                    <h3>Гарантия соответствия стандартам</h3>
+                    <p>Система менеджмента качества сертифицирована по международным стандартам. Каждая партия проходит 100% выходной контроль на автоматизированных стендах.</p>
+                    <p>Мы обеспечиваем полную прослеживаемость продукции от партии кремния до готового изделия. По запросу предоставляем отчётность по надёжности (MTBF).</p>
+                </div>
+                <div class="img-col">
+                    <img src="{% static 'img/quality.jpg' %}" alt="Контроль" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="industries">
+        <div class="container">
+            <h2 class="section-title">Отрасли применения</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="{% static 'img/industry.jpg' %}" alt="Автоматика" loading="lazy">
+                    <div class="card-content">
+                        <h3>Промышленная автоматика</h3>
+                        <p>Компоненты для ПЛК, частотных преобразователей, датчиков и систем ЧПУ.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="{% static 'img/industry2.jpg' %}" alt="Связь" loading="lazy">
+                    <div class="card-content">
+                        <h3>Телекоммуникации</h3>
+                        <p>СВЧ-модули, высокочастотные платы и компоненты для базовых станций и систем связи.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="{% static 'img/industry3.jpg' %}" alt="Медицина" loading="lazy">
+                    <div class="card-content">
+                        <h3>Медицинская техника</h3>
+                        <p>Высоконадёжные и помехоустойчивые схемы для диагностического оборудования.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section" id="contact">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-text">
+                    <h2>Готовы обсудить ваш проект?</h2>
+                    <p>Оставьте заявку, и наши инженеры свяжутся с вами в течение 15 минут для консультации по разработке или серийному производству.</p>
+                    <div class="cta-contacts">
+                        <p> +7 (123) 456-78-90</p>
+                        <p> sales@electrocomponent.ru</p>
+                    </div>
+                </div>
+                <form class="cta-form" action="#" method="POST">
+                    {% csrf_token %}
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="Телефон" required>
+                    <input type="email" placeholder="E-mail" required>
+                    <button type="submit" class="btn-submit">Отправить заявку</button>
+                    <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>ЭлектроКомпонент</h4>
+                <p>Разработка и производство электронных компонентов и сложных блоков для высокотехнологичной техники.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p><a href="tel:+71234567890">+7 (123) 456-78-90</a></p>
+                <p><a href="mailto:info@electrocomponent.ru">info@electrocomponent.ru</a></p>
+                <p><a href="mailto:sales@electrocomponent.ru">sales@electrocomponent.ru</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Адрес</h4>
+                <p>г. Ульяновск,</p>
+                <p>ул. Промышленная, д. 10,</p>
+                <p>Бизнес-центр «Электро-Лайн»</p>
+            </div>
+            <div class="footer-col">
+                <h4>Социальные сети</h4>
+                <div class="social-links">
+                    <a href="https://vk.com/" target="_blank" rel="noopener">VK</a>
+                    <a href="https://t.me/" target="_blank" rel="noopener">TG</a>
+                    <a href="https://youtube.com/" target="_blank" rel="noopener">YT</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">2026 Завод «ЭлектроКомпонент». Все права защищены.</div>
+    </div>
+</footer>
+{% endblock %}
